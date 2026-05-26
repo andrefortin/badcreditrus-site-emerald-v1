@@ -442,7 +442,7 @@ export default function HomePage() {
           ═══════════════════════════════════════════════════════════ */}
       <section className="py-12 px-4 border-y border-hairline">
         <div className="max-w-6xl mx-auto">
-          <StaggerContainer className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 text-center">
+          <StaggerContainer className="grid grid-cols-1 place-items-center md:grid-cols-3 gap-6 sm:gap-8 text-center">
             {[
               { icon: ShieldCheck, label: 'FCRA Compliant' },
               { icon: Clock, label: '60–90 Day Milestones' },
@@ -531,7 +531,7 @@ export default function HomePage() {
               Three steps. Zero risk.
             </h2>
             <p className="text-cream-muted text-base sm:text-lg mt-4 max-w-lg">
-              A simple process with no upfront costs. You stay in control of every item challenged.
+              A simple process.
             </p>
           </Reveal>
 
@@ -556,7 +556,7 @@ export default function HomePage() {
                 icon: CreditCard,
                 image: 'https://images.pexels.com/photos/4968630/pexels-photo-4968630.jpeg?auto=compress&cs=tinysrgb&w=600',
                 title: 'Pay for results',
-                text: 'No setup fee. Monthly plans available. Start fixing your credit report now.',
+                text: 'Monthly plans available. Start fixing your credit report now.',
               },
             ].map(({ step, icon: Icon, image, title, text }) => (
               <StaggerItem key={step}>

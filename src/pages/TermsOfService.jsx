@@ -64,7 +64,7 @@ Failure to fulfill these responsibilities may delay or limit the effectiveness o
       title: 'Billing and Payment',
       content: `Our service operates on a pay-for-results model:
 
-• There is no setup fee, enrollment fee, or monthly retainer
+• There is no enrollment fee or monthly retainer
 • You pay only when a deletion or correction is confirmed on your credit report
 • Fees are disclosed and agreed upon before any work begins
 • Payment is due upon confirmation of a successful deletion or correction

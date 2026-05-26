@@ -38,7 +38,7 @@ npx vercel --prod --yes  # deploy to Vercel
 - Pexels images via CDN — no local image hosting, fast loads
 - Static contact form — form submission not wired (no backend)
 - Outfit font — premium geometric sans-serif, matches "emerald trust" positioning
-- Pay-on-results billing model — no setup fee, no monthly retainer (key differentiator)
+- Pay-on-results billing model — no monthly retainer (key differentiator)
 
 ## Compliance Notes
 
