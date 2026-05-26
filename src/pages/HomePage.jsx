@@ -445,7 +445,7 @@ export default function HomePage() {
           <StaggerContainer className="grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 text-center">
             {[
               { icon: ShieldCheck, label: 'FCRA Compliant' },
-              { icon: Clock, label: '30–45 Day Milestones' },
+              { icon: Clock, label: '60–90 Day Milestones' },
               { icon: ChartLine, label: 'Serious Credit Goals' },
             ].map(({ icon: Icon, label }) => (
               <StaggerItem key={label} className="flex flex-col items-center gap-2.5">
@@ -794,7 +794,7 @@ export default function HomePage() {
                   },
                   {
                     q: 'How long does the process take?',
-                    a: 'Some clients see early movement in 30 to 45 days, but every file depends on bureau response timing, documentation, and the number of items involved.',
+                    a: 'Some clients see results in 60 to 90 days, but every file depends on bureau response timing, documentation, and the number of items involved.',
                   },
                   {
                     q: 'Do you guarantee a score increase?',
