@@ -419,7 +419,7 @@ export default function HomePage() {
                 {/* metrics */}
                 <div className="p-5 sm:p-6 flex flex-col gap-4">
                   {[
-                    { label: 'Clients seeing early movement', value: 30, suffix: '–45 days', note: 'Bureau response timing varies by file' },
+                    { label: 'Clients seeing results', value: 60, suffix: '–90 days', note: 'Bureau response timing varies by file' },
                     { label: 'Average items challenged per file', value: 12, suffix: '+', note: 'Collections, inquiries, late payments, charge-offs' },
                   ].map((metric) => (
                     <div key={metric.label} className="flex flex-col gap-1">
