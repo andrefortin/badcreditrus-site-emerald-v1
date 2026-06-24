@@ -65,9 +65,9 @@ export default function Nav() {
           </div>
 
           <div className="flex items-center gap-3">
-            <a href="tel:+13432622451" className="hidden sm:flex items-center gap-1.5 text-sm text-cream-muted hover:text-cream transition-colors duration-300">
+            <a href="tel:+13472044672" className="hidden sm:flex items-center gap-1.5 text-sm text-cream-muted hover:text-cream transition-colors duration-300">
               <Phone weight="fill" size={14} />
-              <span className="hidden lg:inline">+1 (343) 262-2451</span>
+              <span className="hidden lg:inline">+1 (347) 204-4672</span>
             </a>
             {isHome ? (
               <button
